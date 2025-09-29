@@ -105,58 +105,19 @@ Build for Production
 bash# Create production build
 npm run build
 
-# Preview production build
-npm run preview
-Styling Approach
-Uses Styled Components with:
-
-Component-scoped styles
-Media queries for responsive design
-TypeScript props for dynamic styling
-No global CSS pollution
-
-Example:
-typescriptconst Card = styled.article`
-  padding: 32px 0;
-  border-bottom: 1px solid #F2F2F2;
-
-  @media (max-width: 768px) {
-    padding: 24px 0;
-  }
-`;
-
-Typography
-
-Headings: Sohne, "Helvetica Neue", Helvetica, Arial, sans-serif
-Body: source-serif-pro, Georgia, Cambria, "Times New Roman", Times, serif
-UI Elements: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif
-
-Browser Support
-
-Chrome (latest)
-Firefox (latest)
-Safari (latest)
-Edge (latest)
-
-Performance Optimizations
-
-Lazy loading for images
-Component code splitting
-Optimized re-renders with React.memo where appropriate
-CSS-in-JS with no runtime overhead in production
 
 Future Enhancements
 
-[xx] Infinite scroll for article feed
-[x] Article detail page
- User authentication
- Dark mode support
- Search functionality
- Bookmark/save functionality with persistence
- Real API integration
- Comments section
- User profiles
- Writing/publishing articles
+Infinite scroll for article feed
+Article detail page
+User authentication
+Dark mode support
+Search functionality
+Bookmark/save functionality with persistence
+Real API integration
+Comments section
+User profiles
+Writing/publishing articles
 
 Contributing
 Contributions are welcome! Please feel free to submit a Pull Request.
