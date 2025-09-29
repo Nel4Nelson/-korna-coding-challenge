@@ -108,16 +108,16 @@ npm run build
 
 Future Enhancements
 
-Infinite scroll for article feed
-Article detail page
-User authentication
-Dark mode support
-Search functionality
-Bookmark/save functionality with persistence
-Real API integration
-Comments section
-User profiles
-Writing/publishing articles
+- Infinite scroll for article feed
+- Article detail page
+- User authentication
+- Dark mode support
+- Search functionality
+- Bookmark/save functionality with persistence
+- Real API integration
+- Comments section
+- User profiles
+- Writing/publishing articles
 
 Contributing
 Contributions are welcome! Please feel free to submit a Pull Request.
