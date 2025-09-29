@@ -19,56 +19,6 @@ A pixel-perfect, responsive clone of Medium.com's homepage built with React, Typ
 - **Styled Components** - CSS-in-JS styling solution
 - **Vite** - Build tool and dev server
 
-## Project Structure
-
-src/
-├── components/
-│   ├── features/           # Feature modules
-│   │   ├── Home/
-│   │   │   ├── ArticleCard.tsx
-│   │   │   ├── ArticleFeed.tsx
-│   │   │   └── HomeTabs.tsx
-│   │   └── Notifications/
-│   ├── icons/              # SVG icon components
-│   │   ├── MenuIcon.tsx
-│   │   ├── SearchIcon.tsx
-│   │   ├── WriteIcon.tsx
-│   │   ├── BellIcon.tsx
-│   │   ├── ClapIcon.tsx
-│   │   ├── CommentIcon.tsx
-│   │   ├── BookmarkIcon.tsx
-│   │   ├── DismissIcon.tsx
-│   │   ├── MoreIcon.tsx
-│   │   ├── StarFilledIcon.tsx
-│   │   ├── DocumentIcon.tsx
-│   │   ├── SettingsIcon.tsx
-│   │   ├── StarIcon.tsx
-│   │   ├── HandshakeIcon.tsx
-│   │   └── HelpIcon.tsx
-│   ├── layout/             # Layout components
-│   │   ├── Header.tsx
-│   │   └── sidebar/
-│   │       ├── Sidebar.tsx
-│   │       ├── StaffPicks.tsx
-│   │       ├── RecommendedTopics.tsx
-│   │       ├── WhoToFollow.tsx
-│   │       └── ReadingList.tsx
-│   └── ui/                 # Reusable UI components
-│       ├── Avatar.tsx
-│       ├── Button.tsx
-│       ├── IconButton.tsx
-│       ├── Logo.tsx
-│       ├── Popover.tsx
-│       ├── SearchBar.tsx
-│       ├── Tabs.tsx
-│       ├── TabsWithUrlState.tsx
-│       └── Tooltip.tsx
-├── pages/
-│   └── Home.tsx
-├── routes.tsx              # Route configuration
-├── App.tsx                 # Root component with layout
-├── main.tsx               # Entry point
-└── GlobalStyles.tsx       # Global styles and resets
 
 ## Component Architecture
 
@@ -114,6 +64,7 @@ Uses React Router's `useSearchParams` to sync tab state with URL:
   defaultTab="for-you"
   queryParam="tab"
 />
+```
 Tooltips
 Interactive tooltips on hover for better UX:
 typescript<Tooltip content="Save">
@@ -196,8 +147,8 @@ CSS-in-JS with no runtime overhead in production
 
 Future Enhancements
 
- Infinite scroll for article feed
- Article detail page
+[xx] Infinite scroll for article feed
+[x] Article detail page
  User authentication
  Dark mode support
  Search functionality
